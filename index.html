@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>影片分享</title>
+<style>
+  :root{
+    --bg:#f6f3ee; --card:#ffffff; --ink:#2b2b2b; --muted:#7a7266;
+    --g1:#3f6e8c; --g1l:#e6eef4;
+    --g2:#8c5a3c; --g2l:#f4ebe4;
+    --g3:#4f7a4a; --g3l:#e8f1e6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);
+       font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif;
+       line-height:1.6}
+  header{text-align:center;padding:56px 20px 36px}
+  header h1{font-family:"Noto Serif TC","Songti TC",serif;font-size:44px;
+            letter-spacing:.3em;font-weight:700}
+  header .line{width:64px;height:3px;background:var(--ink);margin:18px auto 14px;border-radius:2px}
+  header p{color:var(--muted);font-size:18px;letter-spacing:.1em}
+  main{max-width:1080px;margin:0 auto;padding:0 20px 64px;display:grid;gap:28px}
+  section{background:var(--card);border-radius:18px;padding:28px 30px 32px;
+          box-shadow:0 2px 14px rgba(0,0,0,.05);border-top:6px solid var(--c)}
+  section h2{font-size:26px;color:var(--c);display:flex;align-items:baseline;gap:12px}
+  section h2 small{font-size:16px;color:var(--muted);font-weight:400}
+  section .desc{color:var(--muted);font-size:17px;margin:6px 0 20px}
+  .btns{display:flex;flex-wrap:wrap;gap:14px}
+  a.kw{display:flex;flex-direction:column;justify-content:center;min-width:180px;
+       padding:16px 22px;border-radius:14px;text-decoration:none;
+       background:var(--cl);color:var(--c);border:2px solid transparent;
+       transition:all .18s ease}
+  a.kw b{font-size:22px;letter-spacing:.08em}
+  a.kw span{font-size:15px;color:var(--muted);margin-top:2px}
+  a.kw:hover{background:var(--c);color:#fff;transform:translateY(-2px);
+             box-shadow:0 6px 16px rgba(0,0,0,.12)}
+  a.kw:hover span{color:#ffffffcc}
+  .g1{--c:var(--g1);--cl:var(--g1l)} .g2{--c:var(--g2);--cl:var(--g2l)} .g3{--c:var(--g3);--cl:var(--g3l)}
+  footer{text-align:center;color:var(--muted);font-size:15px;padding:0 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <h1>影片分享</h1>
+  <div class="line"></div>
+  <p>朱先生讀書會　精選影音</p>
+</header>
+<main>
+  <section class="g1">
+    <h2>人生哲思 <small>3 部</small></h2>
+    <p class="desc">從經典與故事中，看見創作、選擇與人生的智慧。</p>
+    <div class="btns">
+      <a class="kw" href="https://youtu.be/iWwVs2kAHXc" target="_blank" rel="noopener"><b>道德經</b><span>Rick Rubin 的四十年修行</span></a>
+      <a class="kw" href="https://youtu.be/V3tztf2N5UA" target="_blank" rel="noopener"><b>瑪格麗特定理</b><span>在麻將中找到人生解答</span></a>
+      <a class="kw" href="https://youtu.be/vJRO980bj68" target="_blank" rel="noopener"><b>沙丘之父</b><span>八年創造一個神</span></a>
+    </div>
+  </section>
+  <section class="g2">
+    <h2>晚清家風與傳承 <small>5 部</small></h2>
+    <p class="desc">五位晚清名臣身後的家產與子孫，看家風如何影響百年。</p>
+    <div class="btns">
+      <a class="kw" href="https://youtu.be/uosL0EHZQ1s" target="_blank" rel="noopener"><b>曾國藩</b><span>不留銀錢，一門百位學者</span></a>
+      <a class="kw" href="https://youtu.be/6A5p3saZV6o" target="_blank" rel="noopener"><b>左宗棠</b><span>兩袖清風，子孫成醫學泰斗</span></a>
+      <a class="kw" href="https://youtu.be/XbCCrXic3Oc" target="_blank" rel="noopener"><b>李鴻章</b><span>千萬家產的百年結局</span></a>
+      <a class="kw" href="https://youtu.be/j3r_DNAfdCk" target="_blank" rel="noopener"><b>袁世凱</b><span>三十二位子女的命運</span></a>
+      <a class="kw" href="https://youtu.be/mAuGNsXnvxQ" target="_blank" rel="noopener"><b>盛宣懷</b><span>晚清首富的家業興衰</span></a>
+    </div>
+  </section>
+  <section class="g3">
+    <h2>養生保健 <small>2 則</small></h2>
+    <p class="desc">日常可做的保健觀念，照顧身體從小地方開始。</p>
+    <div class="btns">
+      <a class="kw" href="https://youtu.be/Q50iET2HF_w" target="_blank" rel="noopener"><b>吊單槓</b><span>護脊柱、肺與神經</span></a>
+      <a class="kw" href="https://xhslink.com/o/2olOMisR3Te" target="_blank" rel="noopener"><b>牙齒與臟腑</b><span>中醫圖解（小紅書）</span></a>
+    </div>
+  </section>
+</main>
+<footer>點選關鍵字即可開啟影片，於 YouTube 播放器右下角可切換全螢幕。</footer>
+</body>
+</html>
