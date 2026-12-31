@@ -42,6 +42,7 @@
   /* 內嵌播放器 */
   .player{position:fixed;inset:0;background:rgba(20,18,15,.95);display:none;align-items:center;justify-content:center;z-index:50;flex-direction:column;gap:1.2rem}
   .player.open{display:flex}
+  body.playing header,body.playing main,body.playing footer{filter:blur(6px);opacity:.25}
   .player .bar{width:min(92vw,calc(80vh*16/9));display:flex;align-items:center;gap:1rem;color:#fff}
   .player .bar h3{font-size:2.2rem;font-weight:700;letter-spacing:.06em;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .player .bar a,.player .bar button{font:inherit;font-size:1.4rem;color:#fff;background:rgba(255,255,255,.14);border:.1rem solid rgba(255,255,255,.35);border-radius:.8rem;padding:.6rem 1.3rem;cursor:pointer;text-decoration:none}
@@ -112,10 +113,10 @@
       ptitle.textContent=a.querySelector('b').textContent+'｜'+a.querySelector('span').textContent;
       pyt.href='https://youtu.be/'+id;
       frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="影片播放"></iframe>';
-      player.classList.add('open');
+      player.classList.add('open');document.body.classList.add('playing');
     });
   });
-  function closeP(){player.classList.remove('open');frame.innerHTML='';}
+  function closeP(){player.classList.remove('open');document.body.classList.remove('playing');frame.innerHTML='';}
   document.getElementById('pclose').onclick=closeP;
   player.addEventListener('click',e=>{if(e.target===player)closeP()});
   document.addEventListener('keydown',e=>{if(e.key==='Escape')closeP()});
