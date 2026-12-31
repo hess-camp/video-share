@@ -112,7 +112,7 @@
       e.preventDefault();
       ptitle.textContent=a.querySelector('b').textContent+'｜'+a.querySelector('span').textContent;
       pyt.href='https://youtu.be/'+id;
-      frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="影片播放"></iframe>';
+      frame.innerHTML='<iframe src="https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="影片播放"></iframe>';
       player.classList.add('open');document.body.classList.add('playing');
     });
   });
